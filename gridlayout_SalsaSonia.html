@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid Layout</title>
+
+    <style>
+      .grid-layout {
+        display: grid;
+        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-rows: auto auto auto;
+        gap: 15px;
+        background-color: #5b004e;
+        padding: 15px;
+        margin: 20px 0;
+      }
+
+      .header {
+        grid-column: 1 / 4;
+        background-color: #f886e7;
+        color: white;
+      }
+      .sidebar {
+        grid-row: 2 / 4;
+        background-color: #f886e7;
+        color: white;
+      }
+      .main-content {
+        background-color: #f886e7;
+        color: white;
+      }
+      .aside {
+        background-color: #f886e7;
+        color: white;
+      }
+      .footer {
+        grid-column: 2 / 4;
+        background-color: #f886e7;
+        color: white;
+      }
+
+      .layout-item {
+        padding: 20px;
+        text-align: center;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h3>Latihan 4: Complete Website Layout By "Salsa Sonia"</h3>
+    <br />
+    <h3>Nama: Salsa Sonia</h3>
+    <h3>NIM: 43230159</h3>
+    <h3>Kelas: SI-2023-KIP-C2</h3>
+    <h3>Prodi: Sistem Informasi</h3>
+    <div class="grid-layout">
+      <div class="header layout-item">Header</div>
+      <div class="sidebar layout-item">Menu</div>
+      <div class="main-content layout-item">Main</div>
+      <div class="aside layout-item">Right</div>
+      <div class="footer layout-item">Footer</div>
+    </div>
+  </body>
+</html>
